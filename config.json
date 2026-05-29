@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "notifyponnect",
+        "uuid": 794136,
+        "checksum": "hb0xd"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
